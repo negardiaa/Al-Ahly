@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:linear-gradient(#790a0a,#000000);
+    height:100vh ;
+    font-family: system-ui;
+}
+a{
+    text-decoration: none;
+    color: #ffff;
+}
+header{
+    position:fixed;
+    width: 95%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+}
+header.logo{
+    font-size: 30px;
+    text-transform: uppercase;
+}
+header ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+header ul li{
+    margin-right: 30px;
+}
+header ul li a{
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+header ul li a:hover , .active{
+    background: #ffff;
+    color: #790a0a;
+}
+.main{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.red-filter{
+     filter: brightness(0) saturate(100%) invert(20%) sepia(100%) saturate(5000%) hue-rotate(-10deg);
+}
+.red-filter2{
+   filter: brightness(0) saturate(100%) invert(15%) sepia(100%) saturate(3000%) hue-rotate(-5deg) brightness(80%) contrast(110%);
+}
+.red-filter3{
+    filter: brightness(0) saturate(100%) invert(10%) sepia(90%) saturate(2500%) hue-rotate(-20deg) brightness(70%) contrast(120%);
+}
+.red-filter5{
+    filter: brightness(0) saturate(100%) invert(20%) sepia(100%) saturate(5000%) hue-rotate(-1deg) brightness(95%) contrast(105%);
+}
+.main::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    height: 100px;
+    width: 100%;
+    background: linear-gradient( to top, #790a0a , transparent);
+}
+.main img{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+#Africaia{
+    mix-blend-mode: screen;
+    transform: translateY(10px);
+    width: 200px;
+    height: auto;
+}
+#AlAhly{
+    transform: translateY(150px);
+    width: 300px;
+    height: auto;
+}
+.nouvil{
+    color: aliceblue;
+    font-size: 25px;
+    text-transform: uppercase;
+    transform: translateY(-140px);
+} 
+.content{
+    color: #ffff;
+    padding: 30px;
+}
+.content h2{
+    margin: 20px;
+    font-size: 30px;
+}
+.content p{
+    margin: 20px;
+}
